@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Agency Sierra Leone - Contact</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="../js/data.js"></script>
+</head>
+<body>
+     <header class="home-header">
+        <div class="container">
+            <h1>FOOTBALL AGENCY SIERRA LEONE</h1>
+        </div>
+    </header>
+    <nav class="home-nav-bar">
+        <div class="container">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="players.html">Players</a></li>
+                <li><a href="matches.html">Matches</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-map-placeholder">
+                <img src="../images/contact.png" alt="Map">
+            </div>
+
+            <section class="contact-details">
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt icon"></i>
+                    <p>42 Siaka Stevens Street, Freetown, Sierra Leone</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone icon"></i>
+                    <p>+232 30 230 347</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope icon"></i>
+                    <p>info@footballagencysl.com</p>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <h3>Fill out this form and we'll be in touch soon</h3>
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-row name-row">
+                        <input type="text" id="firstName" name="firstName" placeholder="First name" required>
+                        <input type="text" id="lastName" name="lastName" placeholder="Last name" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="email" id="email" name="email" placeholder="Email address" required>
+                    </div>
+                    <div class="form-row">
+                        <textarea id="message" name="message" rows="5" placeholder="Ask us anything or share your thoughts" required></textarea>
+                    </div>
+                    <div class="form-row checkbox-row">
+                        <label><input type="checkbox" id="consent" name="consent"> I agree to be contacted about my inquiry</label>
+                    </div>
+                    <div class="form-row">
+                        <button type="submit" class="btn form-btn">Submit</button>
+                    </div>
+                    <div id="contactSuccess" class="success-message" style="display:none;">Thanks — we'll be in touch soon.</div>
+                </form>
+            </section>
+
+            <section class="social-media">
+                <a href="https://wa.me/23230230347" target="_blank" title="WhatsApp" class="social-link"><i class="fab fa-whatsapp social-icon"></i><span>WhatsApp</span></a>
+                <a href="https://www.facebook.com/footballagencysl" target="_blank" title="Facebook" class="social-link"><i class="fab fa-facebook-f social-icon"></i><span>Facebook</span></a>
+                <a href="https://www.instagram.com/footballagencysl" target="_blank" title="Instagram" class="social-link"><i class="fab fa-instagram social-icon"></i><span>Instagram</span></a>
+                <a href="https://www.twitter.com/footballagencysl" target="_blank" title="Twitter" class="social-link"><i class="fab fa-twitter social-icon"></i><span>Twitter</span></a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Football Agency Sierra Leone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
